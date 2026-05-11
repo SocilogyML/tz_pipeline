@@ -1,0 +1,61 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+
+# Local input documents and generated data
+data/input/tz/*
+!data/input/tz/.gitkeep
+
+data/input/product_docs/*
+!data/input/product_docs/.gitkeep
+
+data/input/manual_requirements/*
+!data/input/manual_requirements/.gitkeep
+!data/input/manual_requirements/README.md
+
+data/parsed/*
+!data/parsed/.gitkeep
+
+data/chunks/*
+!data/chunks/.gitkeep
+
+data/index/*
+!data/index/.gitkeep
+
+data/output/*
+!data/output/.gitkeep
+
+# Office temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Temporary files
+*.tmp
+*.bak
+*.log

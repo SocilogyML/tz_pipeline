@@ -1,0 +1,23 @@
+name: tzpipe
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - jupyterlab
+      - ipykernel
+      - python-dotenv
+      - openai
+      - langchain
+      - langchain-openai
+      - pydantic
+      - pydantic-settings
+      - pandas
+      - openpyxl
+      - pypdf
+      - python-docx
+      - qdrant-client
+      - httpx
+      - requests
+      - tqdm
+      - orjson
+      - pytest
